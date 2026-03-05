@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema Rechum - Gestión de Empleados</title>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h1>Sistema Rechum - Gestión de Empleados</h1>
+
+<!-- Formulario para crear empleados -->
+
+<form id="employeeForm">
+
+<input 
+id="name" 
+placeholder="Nombre del empleado"
+required
+>
+
+<input 
+id="department" 
+placeholder="Departamento"
+required
+>
+
+<select id="priority">
+
+<option value="low">Prioridad Baja</option>
+<option value="medium">Prioridad Media</option>
+<option value="high">Prioridad Alta</option>
+
+</select>
+
+<button type="submit">
+Agregar Empleado
+</button>
+
+</form>
+
+
+<h2>Lista de Empleados</h2>
+
+<div id="list"></div>
+
+
+<h2>Estadísticas</h2>
+
+<div id="stats"></div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
